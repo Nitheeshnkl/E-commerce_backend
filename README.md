@@ -1,19 +1,28 @@
-# The Ultimate Spring Boot Course
+# E-commerce Backend
 
-This repository contains the starter project for Part 2 of my Spring Boot course:
+Backend REST API for an e-commerce platform built with **Spring Boot**, **Java**, and **SQL**, starting from the [`spring-api-starter`](https://github.com/mosh-hamedani/spring-api-starter) foundation and extended with store controllers, DTOs, entities, mappers, and repositories.
 
-[https://codewithmosh.com/p/spring-boot-building-apis](https://codewithmosh.com/p/spring-boot-building-apis)
+## Key Modules & Structure
 
-## About this Repository 
+Based on the current project layout (`src/main`):
 
-This project is based on the final project from Part 1 of the course, but I’ve cleaned it up and removed unnecessary playground code so we can focus on building APIs in Part 2.
+- **Controllers (`controllers/`)**: Request handling and API endpoints (`HomeController`, `MessageController`, `ProductController`, `UserController`).
+- **DTOs (`dtos/`)**: Request/response payloads for users, products, and password updates (`UserDto`, `RegisterUserRequest`, `UpdateUserRequest`, `ChangePasswordRequest`, `ProductDto`).
+- **Entities (`entities/`)**: Domain persistence models (`Message`, plus store/practice entities under `practiceEntities/`).
+- **Mappers (`mappers/`)**: Conversions between entities and DTOs (`ProductMapper`, `UserMapper`).
+- **Repositories (`repositories/`)**: Data access layer (`TeacherRepository`, plus store data access).
+- **Resources & Database (`src/main/resources/`)**: Static/template files and `script.sql` for database schema/setup.
 
-You’ll be cloning this repository and coding along with me as we extend the project.
+## Getting Started
 
-To get started, clone the repository to your local machine:
+### Prerequisites
+- **Java** (JDK compatible with the project's `pom.xml`)
+- **Maven** (or use the included Maven wrapper `./mvnw`)
+- **Database** configured for your Spring Boot profile and `script.sql`
 
-```sh
-git clone https://github.com/mosh-hamedani/spring-api-starter
+### Run Locally
 
-cd spring-api
-```
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Nitheeshnkl/E-commerce_backend.git](https://github.com/Nitheeshnkl/E-commerce_backend.git)
+   cd E-commerce_backend
